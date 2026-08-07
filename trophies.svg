@@ -1,0 +1,93 @@
+<svg viewBox="0 0 700 165" width="700" height="165" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0f2e"/>
+      <stop offset="100%" stop-color="#2b1150"/>
+    </linearGradient>
+    <clipPath id="tCardClip"><rect x="0" y="0" width="700" height="165" rx="16"/></clipPath>
+    <filter id="tGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#tCardClip)">
+    <rect x="0" y="0" width="700" height="165" fill="url(#tbg)"/>
+    <rect x="0.5" y="0.5" width="699" height="164" rx="16" fill="none" stroke="#7a5cff" stroke-opacity="0.4"/>
+
+    <g transform="translate(16,18)">
+      <rect x="0" y="0" width="128" height="129" rx="12" fill="#150c26" stroke="#ff6ec7" stroke-width="1.4" opacity="0" transform-origin="64.0px 64.5px">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.20s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" values="0.6;1.08;1" keyTimes="0;0.7;1" dur="0.5s" begin="0.20s" fill="freeze" additive="sum"/>
+      </rect>
+      <text x="64.0" y="34" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11" fill="#c9b8ff" opacity="0">Commits
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.35s" fill="freeze"/>
+      </text>
+      <text x="64.0" y="80" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="34" font-weight="800" fill="#ff6ec7" filter="url(#tGlow)" opacity="0">SSS
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.45s" fill="freeze"/>
+      </text>
+      <rect x="-128" y="0" width="51" height="129" fill="#ffffff" opacity="0.12" transform="skewX(-18)">
+        <animate attributeName="x" values="-128;179" dur="1.6s" begin="1.60s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(152,18)">
+      <rect x="0" y="0" width="128" height="129" rx="12" fill="#150c26" stroke="#8de3ff" stroke-width="1.4" opacity="0" transform-origin="64.0px 64.5px">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.38s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" values="0.6;1.08;1" keyTimes="0;0.7;1" dur="0.5s" begin="0.38s" fill="freeze" additive="sum"/>
+      </rect>
+      <text x="64.0" y="34" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11" fill="#c9b8ff" opacity="0">CTF Streak
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.53s" fill="freeze"/>
+      </text>
+      <text x="64.0" y="80" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="34" font-weight="800" fill="#8de3ff" filter="url(#tGlow)" opacity="0">A+
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.63s" fill="freeze"/>
+      </text>
+      <rect x="-128" y="0" width="51" height="129" fill="#ffffff" opacity="0.12" transform="skewX(-18)">
+        <animate attributeName="x" values="-128;179" dur="1.6s" begin="1.90s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(288,18)">
+      <rect x="0" y="0" width="128" height="129" rx="12" fill="#150c26" stroke="#7a5cff" stroke-width="1.4" opacity="0" transform-origin="64.0px 64.5px">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.56s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" values="0.6;1.08;1" keyTimes="0;0.7;1" dur="0.5s" begin="0.56s" fill="freeze" additive="sum"/>
+      </rect>
+      <text x="64.0" y="34" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11" fill="#c9b8ff" opacity="0">Pull Shark
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.71s" fill="freeze"/>
+      </text>
+      <text x="64.0" y="80" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="34" font-weight="800" fill="#7a5cff" filter="url(#tGlow)" opacity="0">S
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.81s" fill="freeze"/>
+      </text>
+      <rect x="-128" y="0" width="51" height="129" fill="#ffffff" opacity="0.12" transform="skewX(-18)">
+        <animate attributeName="x" values="-128;179" dur="1.6s" begin="2.20s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(424,18)">
+      <rect x="0" y="0" width="128" height="129" rx="12" fill="#150c26" stroke="#ffb347" stroke-width="1.4" opacity="0" transform-origin="64.0px 64.5px">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.74s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" values="0.6;1.08;1" keyTimes="0;0.7;1" dur="0.5s" begin="0.74s" fill="freeze" additive="sum"/>
+      </rect>
+      <text x="64.0" y="34" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11" fill="#c9b8ff" opacity="0">Repositories
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.89s" fill="freeze"/>
+      </text>
+      <text x="64.0" y="80" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="34" font-weight="800" fill="#ffb347" filter="url(#tGlow)" opacity="0">A
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.99s" fill="freeze"/>
+      </text>
+      <rect x="-128" y="0" width="51" height="129" fill="#ffffff" opacity="0.12" transform="skewX(-18)">
+        <animate attributeName="x" values="-128;179" dur="1.6s" begin="2.50s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(560,18)">
+      <rect x="0" y="0" width="128" height="129" rx="12" fill="#150c26" stroke="#7ee787" stroke-width="1.4" opacity="0" transform-origin="64.0px 64.5px">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.92s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" values="0.6;1.08;1" keyTimes="0;0.7;1" dur="0.5s" begin="0.92s" fill="freeze" additive="sum"/>
+      </rect>
+      <text x="64.0" y="34" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11" fill="#c9b8ff" opacity="0">Followers
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.07s" fill="freeze"/>
+      </text>
+      <text x="64.0" y="80" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="34" font-weight="800" fill="#7ee787" filter="url(#tGlow)" opacity="0">B+
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.17s" fill="freeze"/>
+      </text>
+      <rect x="-128" y="0" width="51" height="129" fill="#ffffff" opacity="0.12" transform="skewX(-18)">
+        <animate attributeName="x" values="-128;179" dur="1.6s" begin="2.80s" fill="freeze"/>
+      </rect>
+    </g>
+  </g>
+</svg>

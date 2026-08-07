@@ -1,0 +1,64 @@
+<svg viewBox="0 0 495 195" width="495" height="195" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0f2e"/>
+      <stop offset="100%" stop-color="#2b1150"/>
+    </linearGradient>
+    <clipPath id="cardClip2"><rect x="0" y="0" width="495" height="195" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip2)">
+    <rect x="0" y="0" width="495" height="195" fill="url(#lbg)"/>
+    <rect x="0.5" y="0.5" width="494" height="194" rx="16" fill="none" stroke="#7a5cff" stroke-opacity="0.4"/>
+    <text x="24" y="34" font-family="'Segoe UI',sans-serif" font-size="17" font-weight="700" fill="#ffffff">Most Used Languages</text>
+    <line x1="24" y1="46" x2="190" y2="46" stroke="#8de3ff" stroke-width="2">
+      <animate attributeName="x2" values="24;190" dur="0.8s" begin="0.2s" fill="freeze"/>
+    </line>
+
+    <!-- segmented bar -->
+    <g transform="translate(24,64)">
+      <rect x="0" y="0" width="447" height="14" rx="7" fill="#241a3d"/>
+      <rect x="0.0" y="0" width="0" height="14" fill="#3572A5">
+        <animate attributeName="width" values="0;232.4" dur="0.9s" begin="0.50s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+      </rect>
+      <rect x="232.4" y="0" width="0" height="14" fill="#cb171e">
+        <animate attributeName="width" values="0;80.5" dur="0.9s" begin="0.65s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+      </rect>
+      <rect x="312.9" y="0" width="0" height="14" fill="#89e051">
+        <animate attributeName="width" values="0;62.6" dur="0.9s" begin="0.80s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+      </rect>
+      <rect x="375.5" y="0" width="0" height="14" fill="#083fa1">
+        <animate attributeName="width" values="0;44.7" dur="0.9s" begin="0.95s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+      </rect>
+      <rect x="420.2" y="0" width="0" height="14" fill="#e34c26">
+        <animate attributeName="width" values="0;26.8" dur="0.9s" begin="1.10s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+      </rect>
+    </g>
+    <g transform="translate(24,110)" font-family="'JetBrains Mono',monospace" font-size="13" fill="#d8cfff">
+      <g transform="translate(0,0)" opacity="0">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.90s" fill="freeze"/>
+        <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
+        <text x="16" y="0">Python <tspan fill="#8577ab">52%</tspan></text>
+      </g>
+      <g transform="translate(240,0)" opacity="0">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.02s" fill="freeze"/>
+        <circle cx="5" cy="-4" r="5" fill="#cb171e"/>
+        <text x="16" y="0">YAML <tspan fill="#8577ab">18%</tspan></text>
+      </g>
+      <g transform="translate(0,26)" opacity="0">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.14s" fill="freeze"/>
+        <circle cx="5" cy="-4" r="5" fill="#89e051"/>
+        <text x="16" y="0">Shell <tspan fill="#8577ab">14%</tspan></text>
+      </g>
+      <g transform="translate(240,26)" opacity="0">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.26s" fill="freeze"/>
+        <circle cx="5" cy="-4" r="5" fill="#083fa1"/>
+        <text x="16" y="0">Markdown <tspan fill="#8577ab">10%</tspan></text>
+      </g>
+      <g transform="translate(0,52)" opacity="0">
+        <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.38s" fill="freeze"/>
+        <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
+        <text x="16" y="0">HTML <tspan fill="#8577ab">6%</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
