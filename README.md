@@ -10,7 +10,7 @@
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/opalgupta)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:theopalgupta.og@gmail.com)
 [![GitHub](https://img.shields.io/badge/-the--opalgupta-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/the-opalgupta)
 
@@ -34,8 +34,8 @@ I'm a cybersecurity student and SOC/blue-team intern who likes turning raw logs 
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Threat-Lens**](https://github.com/the-opalgupta/Threat-Lens) | Python CLI that parses `.eml` files, analyzes headers, extracts URLs, checks VirusTotal, and outputs a weighted phishing confidence score | Python, VirusTotal API v3 |
-| **BlueWatch** | A mini SIEM project for log ingestion, correlation, and alerting | Elastic Stack |
+| [**Threat-Lens**](https://github.com/the-opalgupta/Threat-Lens) | Python CLI that parses `.eml` files, analyses headers, extracts URLs, checks VirusTotal, and outputs a weighted phishing confidence score | Python, VirusTotal API v3 |
+| [**BlueWatch**](https://github.com/the-opalgupta/Blue-Watch) | A mini SIEM project for log ingestion, correlation, and alerting | Elastic Stack |
 | **Detection Rules & IR Playbook** | Sigma/YAML detection rules paired with an incident-response playbook | Sigma, YAML |
 
 <br>
