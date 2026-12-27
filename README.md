@@ -1,78 +1,19 @@
-<div align="center">
+<img src="./radar.svg" width="100%" alt="Opal Gupta — Blue Team | Detection engineering, SOC and DFIR">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=1">
-  <img alt="Opal Gupta banner" src="banner.svg?v=1" width="100%">
-</picture>
+I build tools for investigating suspicious activity. My projects start with questions like *Did those failed SSH logins end in a successful session?* and *What did the endpoint record before the alert fired?*
 
-<img src="lanyard.svg?v=1" width="220" alt="Opal Gupta ID badge">
+## Featured lab · [Glasshouse](https://github.com/the-opalgupta/Glass-House)
 
-<br>
+I ran six attack simulations against a Windows endpoint and wrote an incident report for each. I used Sysmon and Wazuh to trace what happened and mapped the results to MITRE ATT&CK.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/opalgupta)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:theopalgupta.og@gmail.com)
-[![GitHub](https://img.shields.io/badge/-the--opalgupta-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/the-opalgupta)
+> **What caught the attack?** In the RunOnce persistence test, both Sysmon and Wazuh flagged the registry change. In the process injection test, Windows Defender blocked the attempt before the code ran.
 
-</div>
+[Explore the six simulations and results →](https://github.com/the-opalgupta/Glass-House#attack-simulations)
 
-<br>
+## Security tools
 
-## About Me
-
-I'm a cybersecurity student and SOC/blue-team intern who likes turning raw logs into real answers. I build detection tooling, break things in CTFs, and write up what I learn along the way.
-
-- 🔭 Currently building blue-team tools: SIEM projects, phishing triage, DFIR playbooks
-- 🌱 Currently deepening my Elastic Stack + threat hunting skills
-- 🎯 Competing in CTFs with team **Cyber Sapien**
-- 💬 Ask me about MITRE ATT&CK, SOC workflows, or phishing analysis
-- ⚡ Fun fact: logs > luck
-
-<br>
-
-## Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Threat-Lens**](https://github.com/the-opalgupta/Threat-Lens) | Python CLI that parses `.eml` files, analyses headers, extracts URLs, checks VirusTotal, and outputs a weighted phishing confidence score | Python, VirusTotal API v3 |
-| [**BlueWatch**](https://github.com/the-opalgupta/Blue-Watch) | A mini SIEM project for log ingestion, correlation, and alerting | Elastic Stack |
-| **Detection Rules & IR Playbook** | Sigma/YAML detection rules paired with an incident-response playbook | Sigma, YAML |
-
-<br>
-
-## GitHub Stats
-
-<div align="center">
-<img src="stats.svg?v=1" width="49%" alt="GitHub stats">
-<img src="langs.svg?v=1" width="49%" alt="Top languages">
-</div>
-
-<div align="center">
-<img src="trophies.svg?v=1" width="100%" alt="Trophies">
-</div>
-
-<br>
-
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-opalgupta/the-opalgupta/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-opalgupta/the-opalgupta/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/the-opalgupta/the-opalgupta/output/github-snake.svg" width="100%">
-</picture>
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Profile views](https://komarev.com/ghpvc/?username=the-opalgupta&color=b06bff&style=flat-square&label=Profile+Views)
-
-</div>
-
-<div align="center">
-<sub>Built with logs, luck (mostly logs), and way too much coffee.</sub>
-</div>
+| Project | What it does |
+| :--- | :--- |
+| [**Blue Watch**](https://github.com/the-opalgupta/Blue-Watch) | Correlates Apache and SSH logs in Python to trace a simulated intrusion from web reconnaissance to privilege escalation. Generates a scored incident report. |
+| [**ThreatLens**](https://github.com/the-opalgupta/Threat-Lens) | Checks email headers, attachments and URLs for phishing indicators. Combines those findings with VirusTotal results into a score from 0 to 100. |
+| [**Evidence Vault**](https://github.com/the-opalgupta/Evidence-Vault) | Tracks who holds each evidence file and checks its digital fingerprint for changes after collection. |
