@@ -9,5 +9,3 @@
 <a href="https://github.com/the-opalgupta/Glass-House"><img src="./case-03.svg" width="49%" alt="Glasshouse — Tests Wazuh and Sysmon against six simulated attacks on Windows."></a>
 <a href="https://github.com/the-opalgupta/Evidence-Vault"><img src="./case-04.svg" width="49%" alt="Evidence Vault — Tracks evidence handoffs and flags changes to collected files."></a>
 </p>
-
-<img src="./hunt.svg" width="100%" alt="Threat hunting in progress">
