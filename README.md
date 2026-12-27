@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./indigo/console-light.svg?v=blink1">
-  <img src="./indigo/console.svg?v=blink1" width="100%" alt="Opal Gupta’s SOC Console — Blue Team, SOC and DFIR">
+  <source media="(prefers-color-scheme: light)" srcset="./indigo/prompt-light.svg">
+  <img src="./indigo/prompt.svg" width="100%" alt="Opal Gupta’s SOC Console — Blue Team, SOC and DFIR">
 </picture>
 
 <p align="center">
