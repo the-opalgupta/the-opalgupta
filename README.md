@@ -1,19 +1,54 @@
-<img src="./radar.svg" width="100%" alt="Opal Gupta — Blue Team | Detection engineering, SOC and DFIR">
+<img src="./terminal.svg" width="100%" alt="Opal Gupta (@the-opalgupta) — Detection engineering, SOC and DFIR. Logs over luck.">
 
-I build tools for investigating suspicious activity. My projects start with questions like *Did those failed SSH logins end in a successful session?* and *What did the endpoint record before the alert fired?*
+## `~/lab`  Security projects
 
-## Featured lab · [Glasshouse](https://github.com/the-opalgupta/Glass-House)
+I like the moment when two ordinary log entries start to tell a story. A string of failed SSH logins is noisy. A successful login from the same IP a minute later is where I start digging.
 
-I ran six attack simulations against a Windows endpoint and wrote an incident report for each. I used Sysmon and Wazuh to trace what happened and mapped the results to MITRE ATT&CK.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> **What caught the attack?** In the RunOnce persistence test, both Sysmon and Wazuh flagged the registry change. In the process injection test, Windows Defender blocked the attempt before the code ran.
+### [Glasshouse ↗](https://github.com/the-opalgupta/Glass-House)
 
-[Explore the six simulations and results →](https://github.com/the-opalgupta/Glass-House#attack-simulations)
+`Wazuh` `Sysmon` `MITRE ATT&CK`
 
-## Security tools
+I ran six attack simulations against a Windows endpoint and documented what each security control caught.
 
-| Project | What it does |
-| :--- | :--- |
-| [**Blue Watch**](https://github.com/the-opalgupta/Blue-Watch) | Correlates Apache and SSH logs in Python to trace a simulated intrusion from web reconnaissance to privilege escalation. Generates a scored incident report. |
-| [**ThreatLens**](https://github.com/the-opalgupta/Threat-Lens) | Checks email headers, attachments and URLs for phishing indicators. Combines those findings with VirusTotal results into a score from 0 to 100. |
-| [**Evidence Vault**](https://github.com/the-opalgupta/Evidence-Vault) | Tracks who holds each evidence file and checks its digital fingerprint for changes after collection. |
+</td>
+<td width="50%" valign="top">
+
+### [Blue Watch ↗](https://github.com/the-opalgupta/Blue-Watch)
+
+`Python` `Apache` `SSH`
+
+A mini SIEM that follows one IP from web reconnaissance to privilege escalation and builds an incident report.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [ThreatLens ↗](https://github.com/the-opalgupta/Threat-Lens)
+
+`Python` `VirusTotal`
+
+A phishing analyser that checks sender mismatches, attachments and suspicious links, then scores the email from 0 to 100.
+
+</td>
+<td valign="top">
+
+### [Evidence Vault ↗](https://github.com/the-opalgupta/Evidence-Vault)
+
+`DFIR` `Chain of custody`
+
+Who has the file, and has it changed? Evidence Vault records each handoff and checks the file’s digital fingerprint.
+
+</td>
+</tr>
+</table>
+
+## `~/lab/notes`  From the incident reports
+
+> **One lab, two very different outcomes.** In my RunOnce test, both Sysmon and Wazuh picked up the registry change. When I tested process injection, Windows Defender blocked it before execution.
+>
+> [Read the Glasshouse test results →](https://github.com/the-opalgupta/Glass-House#attack-simulations)
