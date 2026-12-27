@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 218" width="560" height="218">
 <title>Blue Watch — LOG ANALYSIS</title>
-<rect x="2" y="2" width="556" height="214" rx="18" fill="#161d20" stroke="#3d5550" stroke-width="2"/>
-<path d="M3 60H557" stroke="#314440"/>
-<g fill="#88dfbf" font-family="monospace" font-size="18">
-<path transform="translate(25 16) scale(.88)" d="M0 17H7L12 5L19 27L24 17H32" stroke="#88dfbf" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<rect x="2" y="2" width="556" height="214" rx="18" fill="#121318" stroke="#424652" stroke-width="2"/>
+<path d="M3 60H557" stroke="#343640"/>
+<g fill="#c5cde1" font-family="monospace" font-size="18">
+<path transform="translate(25 16) scale(.88)" d="M0 17H7L12 5L19 27L24 17H32" stroke="#c5cde1" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
 <text x="70" y="39" letter-spacing="2">LOG ANALYSIS</text>
-<text x="530" y="39" text-anchor="end" fill="#abc2bb">CASE / 02</text>
-<path d="M506 112L528 90M508 90H528V110" stroke="#88dfbf" stroke-width="3" fill="none"/>
+<text x="530" y="39" text-anchor="end" fill="#adafba">CASE / 02</text>
+<path d="M506 112L528 90M508 90H528V110" stroke="#c5cde1" stroke-width="3" fill="none"/>
 </g>
-<g font-family="Arial, sans-serif"><text x="26" y="117" font-size="40" font-weight="bold" fill="#f4faf8">Blue Watch</text>
-<text x="27" y="158" font-size="26" fill="#c4d3cf">Links web scans and SSH logins to<tspan x="27" dy="33">reconstruct an intrusion.</tspan></text></g></svg>
+<g font-family="Arial, sans-serif"><text x="26" y="117" font-size="40" font-weight="bold" fill="#ffffff">Blue Watch</text>
+<text x="27" y="158" font-size="26" fill="#ced0db">Links web scans and SSH logins to<tspan x="27" dy="33">reconstruct an intrusion.</tspan></text></g></svg>
