@@ -6,6 +6,8 @@
 <clipPath id="photo"><rect x="-91" y="61" width="182" height="182" rx="10"/></clipPath>
 <style>
 @media(prefers-reduced-motion:no-preference){
+#cursor{animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
 #login{animation:boot .4s .35s backwards}#name{animation:boot .45s .8s backwards}@keyframes boot{from{opacity:0}to{opacity:1}}#pass{animation:sway 6s ease-in-out infinite;transform-origin:969px 0}
 @keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(-2deg)}}
 #snake{animation:run 12s linear infinite}
@@ -24,6 +26,7 @@
 <text x="72" y="144" fill="#adb2ff" font-size="22">$ loading detection rules ... [ok]</text>
 <g id="login"><text x="72" y="190" font-size="22">analyst: opal</text><circle cx="586" cy="182" r="7" fill="#adb2ff"/><text x="605" y="190" fill="#adb2ff" font-size="21">ONLINE</text></g>
 <g id="name"><text x="67" y="290" font-family="Arial,sans-serif" font-size="88" font-weight="bold" letter-spacing="-3">Opal Gupta</text>
+<rect id="cursor" x="540" y="226" width="12" height="65" fill="#adb2ff"/>
 
 <text x="72" y="350" font-size="26">Blue Team / SOC / DFIR</text>
 <text x="72" y="408" font-size="23" fill="#adb2ff"># Logs &gt; Luck.</text></g>
