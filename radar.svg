@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<title>Opal Gupta • Blue Team</title>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#080e20"/><stop offset="1" stop-color="#103047"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#86faff" opacity=".12"/></pattern>
+ <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#51ffdf" stop-opacity=".04"/><stop offset="1" stop-color="#51ffdf" stop-opacity=".5"/></linearGradient>
+</defs>
+<rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="280" rx="20" fill="url(#grid)"/>
+<g transform="translate(965 140)" stroke="#5ae4df" fill="none">
+ <g opacity=".42">
+ <circle r="40"/>
+ <circle r="80"/>
+ <circle r="120"/>
+ <circle r="160"/>
+ <circle r="200"/>
+ <path d="M-250 0H235M0-140V140M-140-140L140 140M-140 140L140-140"/>
+ </g>
+ <circle r="130" stroke-dasharray="2 8.21" stroke-width="6"/>
+ <g transform="rotate(-24)">
+ <path d="M0 0L60-104A120 120 0 0 1 120 0Z" fill="url(#scan)" stroke="none"/>
+ <path d="M0 0H120" stroke-width="3"/>
+ </g>
+ <circle cx="79" cy="-47" r="5" fill="#80ffe5"/><circle cx="79" cy="-47" r="12" opacity=".6"/>
+ <circle cx="-51" cy="59" r="5" fill="#80ffe5"/><circle cx="-51" cy="59" r="12" opacity=".6"/>
+ <circle cx="-66" cy="-23" r="5" fill="#80ffe5"/><circle cx="-66" cy="-23" r="12" opacity=".6"/>
+</g>
+<g font-family="monospace" fill="#73fadd">
+ <text x="58" y="66" font-size="22" letter-spacing="4">&gt;_ BLUE TEAM</text>
+ <text x="52" y="166" font-family="Arial, sans-serif" font-weight="700" font-size="94" fill="#f6fbff">Opal Gupta</text>
+ <text x="58" y="225" font-size="26" fill="#bee1f7">Detection engineering / SOC / DFIR</text>
+</g>
+</svg>
