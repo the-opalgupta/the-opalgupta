@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 218" width="560" height="218">
+<title>Blue Watch — LOG ANALYSIS</title>
+<rect x="2" y="2" width="556" height="214" rx="18" fill="#14152b" stroke="#414375" stroke-width="2"/>
+<path d="M3 60H557" stroke="#33355b"/>
+<g fill="#adb2ff" font-family="monospace" font-size="18">
+<path transform="translate(25 16) scale(.88)" d="M0 17H7L12 5L19 27L24 17H32" stroke="#adb2ff" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<text x="70" y="39" letter-spacing="2">LOG ANALYSIS</text>
+<text x="530" y="39" text-anchor="end" fill="#a2a5cb">CASE / 02</text>
+<path d="M514 111L528 97M515 97H528V110" stroke="#adb2ff" stroke-width="2" fill="none"/>
+</g>
+<g font-family="Arial, sans-serif"><text x="26" y="117" font-size="32" font-weight="bold" fill="#fafaff">Blue Watch</text>
+<text x="27" y="158" font-size="26" fill="#d1d3ed">Links web scans and SSH logins to<tspan x="27" dy="33">reconstruct an intrusion.</tspan></text></g></svg>
