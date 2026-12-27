@@ -1,54 +1,65 @@
-<img src="./terminal.svg" width="100%" alt="Opal Gupta (@the-opalgupta) — Detection engineering, SOC and DFIR. Logs over luck.">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./console-light.svg">
+  <img src="./console.svg" width="100%" alt="Opal Gupta’s SOC Console — Blue Team, SOC and DFIR">
+</picture>
 
-## `~/lab`  Security projects
+### `$ whoami`
 
-I like the moment when two ordinary log entries start to tell a story. A string of failed SSH logins is noisy. A successful login from the same IP a minute later is where I start digging.
+I’m Opal. I read logs the way others read gossip.  
+I build blue-team tools and test detections in my Windows lab.  
+My favourite part of DFIR is figuring out what happened *between* two alerts.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Case files
 
-### [Glasshouse ↗](https://github.com/the-opalgupta/Glass-House)
+### `CASE-001` [ThreatLens](https://github.com/the-opalgupta/Threat-Lens) · Phishing triage
 
-`Wazuh` `Sysmon` `MITRE ATT&CK`
+**Threat**　The sender looks familiar, but replies go to a different domain.  
+**Response**　ThreatLens checks headers and attachments, extracts URLs and queries VirusTotal. It combines the findings into a phishing score.
 
-I ran six attack simulations against a Windows endpoint and documented what each security control caught.
+<img src="./verdict.gif" width="100%" alt="Illustrative ThreatLens verdict for a sample email — 85/100, high confidence phishing">
 
-</td>
-<td width="50%" valign="top">
+### `CASE-002` [Blue Watch](https://github.com/the-opalgupta/Blue-Watch) · Log correlation
 
-### [Blue Watch ↗](https://github.com/the-opalgupta/Blue-Watch)
+**Threat**　A web scan and a series of failed SSH logins appear in separate logs. Did anyone get in?  
+**Response**　I linked Apache and authentication events by IP and account. YAML rules flag event sequences, map them to MITRE ATT&CK and generate a threat-scored incident report.
 
-`Python` `Apache` `SSH`
+### `CASE-003` [Glasshouse](https://github.com/the-opalgupta/Glass-House) · Endpoint detection　`ACTIVE`
 
-A mini SIEM that follows one IP from web reconnaissance to privilege escalation and builds an incident report.
+**Threat**　Which actions on a Windows host leave enough evidence to trigger an alert?  
+**Response**　I ran five Atomic Red Team tests and one network brute-force simulation, then wrote up each result.
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+```mermaid
+flowchart LR
+  A[Attack simulation] --> B[Windows + Sysmon logs] --> C[Wazuh alert]
+```
 
-### [ThreatLens ↗](https://github.com/the-opalgupta/Threat-Lens)
+## Detection coverage · MITRE ATT&CK
 
-`Python` `VirusTotal`
+<img src="./coverage.svg" width="100%" alt="Glasshouse detected PowerShell, brute force, RunOnce persistence and file discovery. SAM export produced a generic alert. Defender blocked process injection.">
 
-A phishing analyser that checks sender mismatches, attachments and suspicious links, then scores the email from 0 to 100.
+**The interesting miss**　Wazuh flagged the registry export, but my custom rule for SAM credential dumping stayed silent. [Read the debugging notes](https://github.com/the-opalgupta/Glass-House/blob/main/Detection-Rules/custom-rule-sam-export.md) · [All six test results](https://github.com/the-opalgupta/Glass-House#attack-simulations)
 
-</td>
-<td valign="top">
+## Arsenal
 
-### [Evidence Vault ↗](https://github.com/the-opalgupta/Evidence-Vault)
+| Task | Tools |
+| --- | --- |
+| Detect | Wazuh · Sysmon · Blue Watch |
+| Investigate | Python · VirusTotal · ThreatLens |
+| Simulate | Atomic Red Team · Kali Linux |
 
-`DFIR` `Chain of custody`
+## Now investigating · DFIR
 
-Who has the file, and has it changed? Evidence Vault records each handoff and checks the file’s digital fingerprint.
+How do you prove a file stayed intact as it passed between investigators? In [Evidence Vault](https://github.com/the-opalgupta/Evidence-Vault), I track each handoff and compare the file’s digital fingerprint with the original.
 
-</td>
-</tr>
-</table>
+<details>
+<summary>🔒 Classified · Open at your own risk</summary>
 
-## `~/lab/notes`  From the incident reports
+My favourite plot twist in Blue Watch? One person in the logs is just trying to get through a normal workday. Look for `luna`.
 
-> **One lab, two very different outcomes.** In my RunOnce test, both Sysmon and Wazuh picked up the registry change. When I tested process injection, Windows Defender blocked it before execution.
->
-> [Read the Glasshouse test results →](https://github.com/the-opalgupta/Glass-House#attack-simulations)
+`ZmxhZ3tsb2dzX292ZXJfbHVja30=`
+
+</details>
+
+<br>
+
+<img src="./hunt.svg" width="100%" alt="Threat hunting in progress">
